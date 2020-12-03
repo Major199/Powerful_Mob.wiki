@@ -34,6 +34,12 @@ There are two types of this ore.One is in nature world and other nether.mining w
 
 An important darkness machine,be used to Analyze Mageweeds and cook a bowl of mysterious.
 
+To analyze Mageweeds,have a mageweed in main-hand and right-click the Analyzer,it'll show the information.
+
+To cook a bowl of mysterious,have a bowl of shadow in main-hand and following items in inventory
+
+evil flesh,evil bone,nature core,superfire ingot,hydroenergy gem,creeper heart,golden apple(normal).
+
 How to get it?
 
 With two Al Block,one redstone Block,3 Evil Block and one diamond Block craft it in craft table.
