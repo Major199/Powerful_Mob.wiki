@@ -76,7 +76,7 @@ Cool down some fluids in Fluid Generator or destroy the natural building built u
 
 **Fluid Generator**
 
-a magical machine that transforms fluids into mysterious blocks,also a part of fixing technology(see Fixing Technology for more details)
+a magical machine that transforms fluids into mysterious blocks,also a part of fixing technology(see [Fixing Technology](github.com/Major199/Powerful_Mob/wiki/Fixing-Technology) for more details)
 
 How to get it?
 
@@ -84,7 +84,7 @@ How to get it?
 
 **Treater**
 
-a magical machine that treat fearful items into creeping horrible materials,also a part of fixing technology(see Fixing Technology for more details)
+a magical machine that treat fearful items into creeping horrible materials,also a part of fixing technology(see [Fixing Technology](github.com/Major199/Powerful_Mob/wiki/Fixing-Technology) for more details)
 
 How to get it?
 
@@ -100,7 +100,7 @@ Rarely spawn at y=0-150 in underwater of nature world,mine with diamond level pi
 
 **Eviling Blocks**
 
-A part of fixing technology(see Fixing Technology for more details)
+A part of fixing technology(see [Fixing Technology](github.com/Major199/Powerful_Mob/wiki/Fixing-Technology) for more details)
 
 How to get it?
 
