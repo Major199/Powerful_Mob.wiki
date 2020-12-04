@@ -62,7 +62,7 @@ Al Bowl is needed in Fixing Technology
 
 Right-click Analyzer with A Bowl of Shadow in main-hand and a variety of materials in inventory to get A Bowl of Mysterious.
 
-see [Blocks](github.com/Major199/Powerful_Mob/wiki/Blocks) for more details.
+see [Blocks](https://github.com/Major199/Powerful_Mob/wiki/Blocks) for more details.
 
 **4.Eviling Ceremony**
 
