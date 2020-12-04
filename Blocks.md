@@ -66,3 +66,42 @@ How to get it?
 
 4.items that dropped:Nature Core(99%+),Wind Fruit(10%+),Wind Sapling(10%+),Nature Talisman(0.9%+)
 
+**Decoration Blocks**
+
+almost only for decoration,connect Decoration Blocks(DB in short name) for a beautiful building
+
+How to get it?
+
+Cool down some fluids in Fluid Generator or destroy the natural building built up with DB
+
+**Fluid Generator**
+
+a magical machine that transforms fluids into mysterious blocks,also a part of fixing technology(see Fixing Technology for more details)
+
+How to get it?
+
+8 glasses and one Wind Fruit crafted in craft table
+
+**Treater**
+
+a magical machine that treat fearful items into creeping horrible materials,also a part of fixing technology(see Fixing Technology for more details)
+
+How to get it?
+
+craft with Totem of Undying,Burning Rod,Glowstone,Gold Block,Shadow Ingot and 4 Al Blocks in Craft Table
+
+**Plastem Ore**
+
+Rare water ore with power of raging water,it's hard but can swim through it easily
+
+How to get it?
+
+Rarely spawn at y=0-150 in underwater of nature world,mine with diamond level pickaxes to have the 20% chance to get it
+
+**Eviling Blocks**
+
+A part of fixing technology(see Fixing Technology for more details)
+
+How to get it?
+
+Crafting with 8 Evil Block and one Shadow Ingot in Craft Table to make a core,8 each type of beginner element materials and one Evil Block to paired each that to make 6 Eviling Brick
