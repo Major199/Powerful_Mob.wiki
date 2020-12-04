@@ -68,7 +68,7 @@ see [Blocks](https://github.com/Major199/Powerful_Mob/wiki/Blocks) for more deta
 
 In order to build this ceremony,7 blocks will be used:Eviling,Eviling Brick A,Eviling Brick B,Eviling Brick C,Eviling Brick D,Eviling Brick E,Eviling Brick F.
 
-First,find a 5*5*5 space,second,place the 7 blocks as following(Eviling Brick A/B/C/D/E/F is short named A/B/C/D/E/F,Eviling is short named Evi,any represents any blocks include empty):
+First,find a 5*5*5 space,second,place the 7 blocks as following(Eviling Brick A/B/C/D/E/F is short named EBA/EBB/EBC/EBD/EBE/EBF,Eviling is short named Evi,any represents any blocks include empty):
 
 1 floor
 
@@ -76,7 +76,7 @@ any any any any any
 
 any any any any any
 
-any any  F  any any
+any any EBF any any
 
 any any any any any
 
@@ -94,15 +94,15 @@ any any any any any
 
 3 floor
 
-any any  D  any any
+any any EBD any any
 
 any any any any any
 
- C  any Evi any  E
+EBC any Evi any EBE
 
 any any any any any
 
-any any  B  any any
+any any EBB any any
 
 4 floor
 
@@ -122,7 +122,7 @@ any any any any any
 
 any any any any any
 
-any any  A  any any
+any any EBA any any
 
 any any any any any
 
