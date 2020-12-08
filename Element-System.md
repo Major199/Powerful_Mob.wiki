@@ -66,3 +66,7 @@ Light is a element which gives self lots of buffs,but others few debuffs,till no
 
 Iron Golem(Standard difficulty)
 
+**6.Darkness**
+
+Darkness is a element which gives others lots of debuffs,but self few buffs,till now,Darkness element contains following mobs:
+
