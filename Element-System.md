@@ -1,0 +1,68 @@
+In Powerful Mob world,there is a behavior inside almost every mob,they strong against or weak against each other,it's called Element System.
+
+7 elements in the world:Fire,Wind,Thunder,Water,Light,Darkness,Void.
+
+Fire strong against Wind but weak against Water.
+
+Wind strong against Thunder but weak against Fire.
+
+Thunder strong against Water but weak against Wind.
+
+Water strong against Fire but weak against Thunder.
+
+Light strong against Darkness.
+
+Darkness strong against Light.
+
+Void both strong and weak against all elements.
+
+**1.Fire**
+
+Fire is mostly a strong offense element,till now,Fire element contains following mobs:
+
+Blaze(Beginner difficulty)
+
+Zombie Pigman(Beginner difficulty)
+
+Magma Cube(Beginner difficulty)
+
+Ghast(Beginner difficulty)
+
+Husk(Beginner difficulty)
+
+**2.Wind**
+
+Wind is mostly a strong healing element,till now,Wind element contains following mobs:
+
+Cave Spider(Beginner difficulty)
+
+Silverfish(Beginner difficulty)
+
+Slime(Beginner difficulty)
+
+**3.Thunder**
+
+Thunder is a balance element,its strength depend on how strong a player is(huger value,armor value,EXP level,HP and so on),till now,Thunder element contains following mobs:
+
+Creeper(Beginner difficulty)
+
+**4.Water**
+
+Water is mostly a strong defense element,till now,Water element contains following mobs:
+
+Snow Golem(Beginner difficulty)
+
+Stray(Beginner difficulty)
+
+Guardian(Beginner difficulty)
+
+Elder Guardian(Beginner difficulty)
+
+Drowned(Beginner difficulty)
+
+**5.Light**
+
+Light is a element which gives self lots of buffs,but others few debuffs,till now,Light element contains following mobs:
+
+Iron Golem(Standard difficulty)
+
