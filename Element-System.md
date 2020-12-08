@@ -70,3 +70,36 @@ Iron Golem(Standard difficulty)
 
 Darkness is a element which gives others lots of debuffs,but self few buffs,till now,Darkness element contains following mobs:
 
+Enderman(Beginner difficulty)
+
+Endermite(Beginner difficulty)
+
+Evoker(Beginner difficulty)
+
+Illusioner(Beginner difficulty)
+
+Pillager(Beginner difficulty)
+
+Ravager(Standard difficulty)
+
+Shulker(Beginner difficulty)
+
+Skeleton(Beginner difficulty)
+
+Spider(Beginner difficulty)
+
+Vex(Beginner difficulty)
+
+Vindicator(Beginner difficulty)
+
+Witch(Beginner difficulty)
+
+Wither Skeleton(Beginner difficulty)
+
+Zombie(Beginner difficulty)
+
+Zombie Villager(Beginner difficulty)
+
+Ender Dragon(Standard difficulty)
+
+Wither(Standard difficulty)
