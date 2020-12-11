@@ -62,13 +62,13 @@ Drowned(Beginner difficulty)
 
 **5.Light**
 
-Light is a element which gives self lots of buffs,but others few debuffs,till now,Light element contains following mobs:
+Light is an element which gives self lots of buffs,but others few debuffs,till now,Light element contains following mobs:
 
 Iron Golem(Standard difficulty)
 
 **6.Darkness**
 
-Darkness is a element which gives others lots of debuffs,but self few buffs,till now,Darkness element contains following mobs:
+Darkness is an element which gives others lots of debuffs,but self few buffs,till now,Darkness element contains following mobs:
 
 Enderman(Beginner difficulty)
 
@@ -103,3 +103,15 @@ Zombie Villager(Beginner difficulty)
 Ender Dragon(Standard difficulty)
 
 Wither(Standard difficulty)
+
+Evil Bug(Beginner difficulty)
+
+**7.Void**
+
+Void is a low defense but high attack element,till now,Void element contains following mobs:
+
+Phantom(Beginner difficulty)
+
+**8.others**
+
+In some introduction,there is a kind of enemy called vanilla enemy,which means all vanilla minecraft mobs(like Zombie,Skeleton).If you found mobs of Powerful Mob weren't affected by some tools had noted vanilla enemy,it's natural.
