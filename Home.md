@@ -4,7 +4,7 @@ When you first came to this world,you may feel puzzled,this world seems to be no
 
 NOTE:It's a mod in updating,you can download the latest version.
 
-NOTE2:From Powerful Mob mod 1.0.3 version,it needs a support mod that make it work properly.Please load the "Geckolib.jar" in the code!
+NOTE2:From Powerful Mob mod 1.0.3 version,it needs a support mod named Geckolib that make it work properly.
 
 NOTE3:We suggest you to open LAN-server always due to the big structure generation.
 
